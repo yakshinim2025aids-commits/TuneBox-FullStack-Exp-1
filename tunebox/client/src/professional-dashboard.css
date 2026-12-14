@@ -1,0 +1,431 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Manrope', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+button,
+input {
+  font-family: 'Manrope', sans-serif;
+}
+
+.sidebar {
+  inset: 0 auto 90px 0;
+  width: 238px;
+  height: auto;
+  border-bottom: 0;
+  padding: 22px 16px 16px;
+  overflow: visible;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.sidebar .brand,
+.sidebar .nav-label,
+.sidebar .side-divider,
+.sidebar .library-head,
+.sidebar .playlist-link,
+.sidebar .side-hint,
+.sidebar .sidebar-bottom {
+  display: flex;
+}
+
+.sidebar .brand {
+  display: flex;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 26px;
+  margin: 2px 8px 34px;
+}
+
+.sidebar .nav-label {
+  display: block;
+  margin: 0 10px 10px;
+  font-size: 10px;
+}
+
+.sidebar .nav-item {
+  width: 100%;
+  height: 44px;
+  margin: 3px 0;
+  padding: 0 12px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+
+.sidebar .side-divider {
+  display: block;
+  height: 1px;
+  margin: 20px 0 16px;
+}
+
+.sidebar .library-head {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar .playlist-link {
+  display: flex;
+  align-items: center;
+  height: 36px;
+  font-size: 12px;
+}
+
+.sidebar .side-hint {
+  display: block;
+  font-size: 11px;
+}
+
+.sidebar .sidebar-bottom {
+  display: block;
+  margin-top: auto;
+}
+
+.main-area {
+  margin-left: 238px;
+  margin-top: 0;
+}
+
+.topbar {
+  height: 72px;
+  padding: 0 44px;
+}
+
+.search-wrap {
+  height: 42px;
+  width: min(520px, 48%);
+  border-radius: 10px;
+}
+
+.search-wrap input {
+  font-size: 13px;
+  letter-spacing: 0;
+}
+
+.live-label {
+  font-size: 10px;
+}
+
+.top-avatar {
+  width: 34px;
+  height: 34px;
+  font-size: 13px;
+}
+
+.content {
+  max-width: 1380px;
+  padding: 34px 44px 48px;
+}
+
+.welcome-row {
+  min-height: 118px;
+  margin: 0 0 18px;
+  padding: 0;
+  border-top: 0;
+}
+
+.welcome-row h1 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(34px, 3.2vw, 46px);
+  line-height: 1.05;
+  letter-spacing: -2.2px;
+  margin: 10px 0 7px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 1.8px;
+}
+
+.subhead {
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 300px;
+  border-radius: 16px;
+  padding: 38px 56px;
+}
+
+.hero h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(38px, 4vw, 54px);
+  line-height: 1.02;
+  letter-spacing: -2.8px;
+  margin: 18px 0 12px;
+}
+
+.hero p {
+  max-width: 330px;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.pill {
+  font-size: 9px;
+  padding: 7px 11px;
+}
+
+.primary-btn {
+  min-height: 42px;
+  padding: 12px 18px;
+  font-size: 12px;
+  border-radius: 9px;
+}
+
+.section {
+  margin-top: 38px;
+}
+
+.section-heading {
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-size: 9px;
+  letter-spacing: 1.55px;
+}
+
+.section-heading h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.9px;
+}
+
+.text-btn {
+  font-size: 11px;
+}
+
+.mood-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.mood-card {
+  min-height: 92px;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.mood-card > span {
+  font-size: 22px;
+  margin-bottom: 3px;
+}
+
+.mood-card b {
+  font-size: 12px;
+}
+
+.mood-card small {
+  font-size: 10px;
+}
+
+.track-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.track-row {
+  min-height: 218px;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.cover-wrap {
+  height: 154px;
+  border-radius: 8px;
+}
+
+.track-info b {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+}
+
+.track-info small {
+  font-size: 11px;
+}
+
+.track-number {
+  top: 18px;
+  left: 18px;
+  height: 30px;
+  min-width: 30px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.track-actions .icon-btn {
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+}
+
+.artist-row {
+  gap: 16px;
+}
+
+.artist-card b {
+  font-size: 12px;
+}
+
+.artist-card small {
+  font-size: 10px;
+}
+
+.player {
+  height: 90px;
+  grid-template-columns: 1fr 1.25fr 1fr;
+  padding: 0 28px;
+}
+
+.now-playing b {
+  font-size: 12px;
+}
+
+.now-playing small {
+  font-size: 10px;
+}
+
+.player-controls {
+  gap: 18px;
+}
+
+.play-main {
+  width: 36px;
+  height: 36px;
+}
+
+.progress-row {
+  font-size: 9px;
+}
+
+.modal {
+  border-radius: 14px;
+}
+
+.modal h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 27px;
+  letter-spacing: -1px;
+}
+
+.modal>p,
+.modal>input,
+.switch-auth {
+  font-size: 12px;
+}
+
+@media (min-width: 761px) and (max-width: 1050px) {
+  .track-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mood-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .content {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+@media (max-width: 760px) {
+  .sidebar {
+    inset: 0 auto 82px 0;
+    width: 260px;
+    height: auto;
+  }
+
+  .main-area {
+    margin-left: 0;
+  }
+
+  .topbar {
+    height: 64px;
+    padding: 0 16px;
+  }
+
+  .search-wrap {
+    width: auto;
+  }
+
+  .content {
+    padding: 24px 16px 34px;
+  }
+
+  .welcome-row h1 {
+    font-size: 32px;
+  }
+
+  .subhead {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 270px;
+    padding: 26px 24px;
+  }
+
+  .hero h2 {
+    font-size: 38px;
+  }
+
+  .section-heading h2 {
+    font-size: 21px;
+  }
+
+  .mood-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .track-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .track-row {
+    min-height: 188px;
+  }
+
+  .cover-wrap {
+    height: 124px;
+  }
+
+  .track-info b {
+    font-size: 12px;
+  }
+
+  .track-info small {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .welcome-row h1 {
+    font-size: 29px;
+  }
+
+  .hero h2 {
+    font-size: 34px;
+  }
+
+  .track-list {
+    grid-template-columns: 1fr;
+  }
+
+  .track-row {
+    min-height: 220px;
+  }
+
+  .cover-wrap {
+    height: 150px;
+  }
+
+  .mood-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
